@@ -1,0 +1,199 @@
+/* Styles généraux */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f2f5;
+    color: #333;
+}
+
+/* Header sticky */
+/* Styles du logo dans le header */
+header .logo {
+    width: 100px;       /* largeur du logo */
+    height: auto;      /* conserve les proportions */
+    margin-right: 20px; /* espace entre logo et menu */
+    vertical-align: middle; /* aligne verticalement avec le texte */
+}
+header {
+    #hero {
+    height: 100vh; /* prend toute la hauteur de l'écran */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+    color: white;
+    background: linear-gradient(to right, rgba(4, 0, 255, 0.9), rgba(122, 51, 255, 0.9));
+    overflow: hidden;
+}
+
+/* Logo en arrière-plan */
+#hero::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 500px;   /* taille du logo */
+    height: 500px;
+    background: url('logo.png') no-repeat center/contain;
+    opacity: 0.5;   /* opacité réduite */
+    transform: translate(-50%, -50%);
+    z-index: 0;
+}
+
+/* Texte au-dessus */
+#hero .hero-text {
+    position: relative;
+    z-index: 1;
+}
+    position: sticky;
+    top: 0;
+    background-color: #000000;
+    color: white;
+    padding: 15px 0;
+    z-index: 100;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+header .container {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+header nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+header nav a:hover {
+    color: #ff0062;
+    
+}
+#hero {
+    height: 100vh; /* prend toute la hauteur de l'écran */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+    color: white;
+    background: linear-gradient(to right, rgba(255,102,0,0.9), rgba(255,156,51,0.9));
+    overflow: hidden;
+}
+
+/* Logo en arrière-plan */
+#hero::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 500px;   /* taille du logo */
+    height: 500px;
+    background: url('logo.png') no-repeat center/contain;
+    opacity: 0.1;   /* opacité réduite */
+    transform: translate(-50%, -50%);
+    z-index: 0;
+}
+
+/* Texte au-dessus */
+#hero .hero-text {
+    position: relative;
+    z-index: 1;
+}
+
+/* Hero section */
+#hero {
+    background: linear-gradient(to right, #5900ff, #000000);
+    color: white;
+    padding: 100px 20px;
+    text-align: center;
+    
+}
+
+#hero h2 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+
+#hero p {
+    font-size: 1.2em;
+    
+}
+
+/* Projets */
+#projets {
+    padding: 60px 20px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.projet-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.projet {
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.projet img {
+    width: 100%;
+    display: block;
+    transition: transform 0.5s;
+}
+
+.projet:hover img {
+    transform: scale(1.1);
+}
+
+.overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background-color: rgba(31,31,31,0.8);
+    color: rgb(255, 255, 255);
+    padding: 20px;
+    transform: translateY(100%);
+    transition: transform 0.3s;
+}
+
+.projet:hover .overlay {
+    transform: translateY(0);
+}
+
+/* Contact */
+#contact {
+    background-color: #1f1f1f;
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    background-color: #222;
+    color: white;
+    padding: 20px 10px;
+}
+
+/* Responsive */
+@media (min-width: 768px) {
+    .projet-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
